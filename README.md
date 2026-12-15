@@ -6,12 +6,12 @@ I'm a big fan of open source and knowledge sharing, so here you can find the sou
 
 Have fun! 🙂
 
-[![Eigengrau](material/readme/game_p1.jpg)](project-one)
-[![Last Fall](material/readme/game_laf.jpg)](last-fall)
-[![Ink Jump](material/readme/game_inj.jpg)](ink-jump)
-[![Throw Out](material/readme/game_to.jpg)](throw-out)
-[![Keep Going](material/readme/game_keg.jpg)](keep-going)
-[![Another Side](material/readme/game_ans.jpg)](another-side)
+[![Eigengrau](material/readme/game_p1.jpg)](https://github.com/MausGames/project-one)
+[![Last Fall](material/readme/game_laf.jpg)](https://github.com/MausGames/last-fall)
+[![Ink Jump](material/readme/game_inj.jpg)](https://github.com/MausGames/ink-jump)
+[![Throw Out](material/readme/game_to.jpg)](https://github.com/MausGames/throw-out)
+[![Keep Going](material/readme/game_keg.jpg)](https://github.com/MausGames/keep-going)
+[![Another Side](material/readme/game_ans.jpg)](https://github.com/MausGames/another-side)
 
 ## 🎮 Game Projects
 
@@ -21,43 +21,43 @@ I like coming up with a mechanic or gimmick and then to arrange and twist it int
 
 <table>
     <tr>
-        <td>🚀 <a href="project-one">Eigengrau</a></td>
+        <td>🚀 <a href="https://github.com/MausGames/project-one">Eigengrau</a></td>
         <td>Colorful shoot'em up with varied and diverse gameplay</td>
     </tr>
     <tr>
-        <td>🍂 <a href="last-fall">Last Fall</a></td>
+        <td>🍂 <a href="https://github.com/MausGames/last-fall">Last Fall</a></td>
         <td>Tricky arcade puzzler made for <a href="https://ldjam.com/events/ludum-dare/49/last-fall">Ludum Dare 49</a></td>
     </tr>
     <tr>
-        <td>🦑 <a href="ink-jump">Ink Jump</a></td>
+        <td>🦑 <a href="https://github.com/MausGames/ink-jump">Ink Jump</a></td>
         <td>Reflective precision platformer made on <a href="https://mipumi.com">Mi'pu'mi</a> day</td>
     </tr>
     <tr>
-        <td>⛰️ <a href="endless-journey">Endless Journey</a></td>
+        <td>⛰️ <a href="https://github.com/MausGames/endless-journey">Endless Journey</a></td>
         <td>Spiritual arcade climber made on <a href="https://mipumi.com">Mi'pu'mi</a> day</td>
     </tr>
     <tr>
-        <td>🪩 <a href="disco-rock">Disco Rock</a></td>
+        <td>🪩 <a href="https://github.com/MausGames/disco-rock">Disco Rock</a></td>
         <td>Very simple endless-runner inspired by the 70s disco era</td>
     </tr>
     <tr>
-        <td>🛹 <a href="flip-it">Flip It</a></td>
+        <td>🛹 <a href="https://github.com/MausGames/flip-it">Flip It</a></td>
         <td>Competitive territory game made on <a href="https://mipumi.com">Mi'pu'mi</a> day</td>
     </tr>
     <tr>
-        <td>🥂 <a href="party-raider">Party Raider</a></td>
+        <td>🥂 <a href="https://github.com/MausGames/party-raider">Party Raider</a></td>
         <td>Multiplayer platform shooter made on <a href="https://mipumi.com">Mi'pu'mi</a> day</td>
     </tr>
     <tr>
-        <td>🏓 <a href="throw-out">Throw Out</a></td>
+        <td>🏓 <a href="https://github.com/MausGames/throw-out">Throw Out</a></td>
         <td>Browser-based Breakout clone with fast 3d graphics</td>
     </tr>
     <tr>
-        <td>☄️️ <a href="keep-going">Keep Going</a></td>
+        <td>☄️️ <a href="https://github.com/MausGames/keep-going">Keep Going</a></td>
         <td>Fast-paced reaction-skill game made on <a href="https://mipumi.com">Mi'pu'mi</a> day</td>
     </tr>
     <tr>
-        <td>🧊 <a href="another-side">Another Side</a></td>
+        <td>🧊 <a href="https://github.com/MausGames/another-side">Another Side</a></td>
         <td>Minimalist puzzle cube made on <a href="https://mipumi.com">Mi'pu'mi</a> day</td>
     </tr>
 </table>
@@ -72,11 +72,11 @@ Nowadays I usually just work on my recent C++ engine since it's easy to modify a
 
 <table>
     <tr>
-        <td>🟠 <a href="core-engine">Core Engine</a></td>
+        <td>🟠 <a href="https://github.com/MausGames/core-engine">Core Engine</a></td>
         <td>C++ Coding Framework for Windows, Linux, macOS and Browser games</td>
     </tr>
     <tr>
-        <td>🟢 <a href="wind-engine">Wind Engine</a></td>
+        <td>🟢 <a href="https://github.com/MausGames/wind-engine">Wind Engine</a></td>
         <td>JavaScript Coding Framework for small WebGL games</td>
     </tr>
 </table>
